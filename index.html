@@ -78,18 +78,534 @@
 </head>
 <body>
 <div class="ai-wrap">
-  <div class="ai-head"><h1>Daily AI news</h1><span class="ai-date">2026-12-16</span></div>
+  <div class="ai-head"><h1>Daily AI news</h1><span class="ai-date">2026-12-17</span></div>
   <div class="ai-meta">Focus: Anthropic · OpenAI · Gemini · Grok. One tab per day; days older than 7 are dropped automatically.</div>
   <div class="tabbar" role="tablist">
-    <button class="tab" role="tab" aria-selected="true" aria-controls="day-2026-12-16">2026-12-16<span class="n">23</span></button>
+    <button class="tab" role="tab" aria-selected="true" aria-controls="day-2026-12-17">2026-12-17<span class="n">33</span></button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="day-2026-12-16">2026-12-16<span class="n">23</span></button>
     <button class="tab" role="tab" aria-selected="false" aria-controls="day-2026-12-15">2026-12-15<span class="n">22</span></button>
     <button class="tab" role="tab" aria-selected="false" aria-controls="day-2026-12-14">2026-12-14<span class="n">17</span></button>
     <button class="tab" role="tab" aria-selected="false" aria-controls="day-2026-12-13">2026-12-13<span class="n">26</span></button>
     <button class="tab" role="tab" aria-selected="false" aria-controls="day-2026-12-12">2026-12-12<span class="n">26</span></button>
     <button class="tab" role="tab" aria-selected="false" aria-controls="day-2026-12-11">2026-12-11<span class="n">25</span></button>
-    <button class="tab" role="tab" aria-selected="false" aria-controls="day-2026-12-10">2026-12-10<span class="n">29</span></button>
   </div>
-  <section class="day" id="day-2026-12-16" role="tabpanel">
+  <section class="day" id="day-2026-12-17" role="tabpanel">
+  <p class="day-sum">22 AI industry · 11 general tech</p>
+  <div class="sec-head">AI industry</div>
+  <div class="cat-head">Anthropic / Claude</div>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">01</span>
+      <h2><a href="https://claude.com/changelog/sign-in-with-claude-is-now-available" target="_blank" rel="noopener">Sign in with Claude launches in beta for plugins, apps and websites</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">Developers can now offer Claude as a sign-in option, so users can sign up or sign in to a connector, app or website with their Claude account. Apps can be created in the Claude Console without requesting access.</p>
+    <ul class="points">
+      <li>Test with up to 10 test users, then publish the app for review</li>
+      <li>Plugins get the same sign-in option, in beta</li>
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://claude.com/changelog/sign-in-with-claude-is-now-available" target="_blank" rel="noopener">claude.com/changelog/sign-in-with-claude-is-now-available</a></span>
+      <div class="kw"><span>sign in with Claude</span><span>OAuth</span><span>plugins</span><span>beta</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">02</span>
+      <h2><a href="https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available" target="_blank" rel="noopener">OpenTelemetry for the Claude Platform is generally available</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">OpenTelemetry export is out of beta, so Claude requests can be traced in an existing observability platform. The telemetry destinations API no longer needs the beta header.</p>
+    <ul class="points">
+      <li>API tracing now covers the advisor tool&#x27;s calls to its model</li>
+      <li>Compactions in Managed Agents sessions are traced, so queries that read their model and token usage from the compaction span need updating</li>
+      <li>Compliance API Activity Feed now records only scheme, host and port of destination URLs</li>
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available" target="_blank" rel="noopener">claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available</a></span>
+      <div class="kw"><span>OpenTelemetry</span><span>observability</span><span>Managed Agents</span><span>Claude Platform</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">03</span>
+      <h2><a href="https://claude.com/changelog/rust-sdk-for-claude-api" target="_blank" rel="noopener">Rust SDK for the Claude API in public beta</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">The Rust SDK offers typed requests and responses, streaming, structured outputs, retries, pagination and OpenTelemetry tracing. Install it with cargo add anthropic.</p>
+    <ul class="points">
+      <li>Auth via API key, Workload Identity Federation or an ant CLI profile</li>
+      <li>Works with Bedrock, Claude Platform on AWS, Google Cloud and Microsoft Foundry</li>
+      <li>Minor releases before 1.0 can include breaking changes</li>
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://claude.com/changelog/rust-sdk-for-claude-api" target="_blank" rel="noopener">claude.com/changelog/rust-sdk-for-claude-api</a></span>
+      <div class="kw"><span>Rust</span><span>SDK</span><span>beta</span><span>Claude API</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">04</span>
+      <h2><a href="https://claude.com/changelog/mcp-tunnels-is-generally-available" target="_blank" rel="noopener">MCP tunnels now generally available on Claude Enterprise</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">MCP tunnels let Claude Enterprise connect to MCP servers inside a private network. The feature moved to general availability on Dec 16.</p>
+    <ul class="points">
+      <li>Managed MCP servers in Claude Desktop on 3P can now send and save files</li>
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://claude.com/changelog/mcp-tunnels-is-generally-available" target="_blank" rel="noopener">claude.com/changelog/mcp-tunnels-is-generally-available</a></span>
+      <div class="kw"><span>MCP</span><span>tunnels</span><span>Enterprise</span><span>private network</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">05</span>
+      <h2><a href="https://claude.com/changelog" target="_blank" rel="noopener">Claude Code gets voice conversations (beta) and /buddy returns</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">Voice conversations with Claude are in beta in Claude Code on web and desktop for Pro, Max, Ultra and Team plans. /buddy is back on Pro, Max and Ultra accounts through Jan 3.</p>
+    <ul class="points">
+      <li>Claude profiles and usernames (beta) now come with Max plans, not just Ultra</li>
+      <li>SSH sessions in Claude Desktop are generally available</li>
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://claude.com/changelog" target="_blank" rel="noopener">claude.com/changelog</a></span>
+      <div class="kw"><span>Claude Code</span><span>voice</span><span>buddy</span><span>Max plan</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">06</span>
+      <h2><a href="https://claude.com/resources/articles/claude-for-microsoft-365-enterprise" target="_blank" rel="noopener">Claude for Microsoft 365 updates: parallel PowerPoint, Word redlines, security center</a></h2>
+      <span class="score"><span class="dot">●●</span><span class="off">○○○</span> <span>2/5</span></span>
+    </div>
+    <p class="summary">Claude for PowerPoint now builds several slides at once. Claude for Word lists its edits to a counterparty&#x27;s markup as tracked changes in one place. Enterprise admins can review controls for Claude in Excel, Word, PowerPoint and Outlook in the security center.</p>
+    <ul class="points">
+      <li>Published as the Advancing Claude for Microsoft 365 article on Dec 16</li>
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://claude.com/resources/articles/claude-for-microsoft-365-enterprise" target="_blank" rel="noopener">claude.com/resources/articles/claude-for-microsoft-365-enterprise</a></span>
+      <div class="kw"><span>Microsoft 365</span><span>PowerPoint</span><span>Word</span><span>Enterprise</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">07</span>
+      <h2><a href="https://claude.com/changelog/salesforce-in-claude-is-generally-available" target="_blank" rel="noopener">Salesforce in Claude is generally available</a></h2>
+      <span class="score"><span class="dot">●●</span><span class="off">○○○</span> <span>2/5</span></span>
+    </div>
+    <p class="summary">The new Salesforce in Claude plugin lets sellers research companies, prep for calls, review pipeline and draft CRM updates.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://claude.com/changelog/salesforce-in-claude-is-generally-available" target="_blank" rel="noopener">claude.com/changelog/salesforce-in-claude-is-generally-available</a></span>
+      <div class="kw"><span>Salesforce</span><span>plugin</span><span>CRM</span><span>GA</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">08</span>
+      <h2><a href="https://www.anthropic.com/news/model-hardware-standard-arm" target="_blank" rel="noopener">Anthropic and Arm expand the Model Hardware Standard</a></h2>
+      <span class="score"><span class="dot">●●</span><span class="off">○○○</span> <span>2/5</span></span>
+    </div>
+    <p class="summary">Anthropic is working with Arm and HHMI Janelia to widen the range of physical devices AI agents can operate through the Model Hardware Standard.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://www.anthropic.com/news/model-hardware-standard-arm" target="_blank" rel="noopener">www.anthropic.com/news/model-hardware-standard-arm</a></span>
+      <div class="kw"><span>Model Hardware Standard</span><span>Arm</span><span>agents</span><span>hardware</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">09</span>
+      <h2><a href="https://docs.anthropic.com/en/release-notes/overview" target="_blank" rel="noopener">Claude API rejects more calls from limited-network Managed Agents sandboxes</a></h2>
+      <span class="score"><span class="dot">●●</span><span class="off">○○○</span> <span>2/5</span></span>
+    </div>
+    <p class="summary">As of Dec 15 the Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls using another organization&#x27;s API key or token.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://docs.anthropic.com/en/release-notes/overview" target="_blank" rel="noopener">docs.anthropic.com/en/release-notes/overview</a></span>
+      <div class="kw"><span>Managed Agents</span><span>sandbox</span><span>API restrictions</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">10</span>
+      <h2><a href="https://claude.com/resources/articles/claude-science-easier-to-use-and-share" target="_blank" rel="noopener">Claude Science easier to use and share</a></h2>
+      <span class="score"><span class="dot">●●</span><span class="off">○○○</span> <span>2/5</span></span>
+    </div>
+    <p class="summary">Researchers can now use Claude Science alongside their other projects and tools in Claude.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://claude.com/resources/articles/claude-science-easier-to-use-and-share" target="_blank" rel="noopener">claude.com/resources/articles/claude-science-easier-to-use-and-share</a></span>
+      <div class="kw"><span>Claude Science</span><span>research</span></div>
+    </div>
+  </article>
+  <div class="cat-head">OpenAI / ChatGPT</div>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">11</span>
+      <h2><a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on" target="_blank" rel="noopener">ChatGPT Skydive voice control mode gets hands-on coverage</a></h2>
+      <span class="score"><span class="dot">●●●●</span><span class="off">○</span> <span>4/5</span></span>
+    </div>
+    <p class="summary">The Verge&#x27;s hands-on describes ChatGPT&#x27;s Skydive voice control mode as quick and almost eerie in how good it is, and as a silent partner. Startup Fortune reports it cuts Mac task times from 11 minutes to 2, and Fortune says it fuels talk of a ChatGPT moment for robotics.</p>
+    <ul class="points">
+      <li>Part of OpenAI&#x27;s push to have users talk to their computer</li>
+      <li>Startups are betting on silent input as the alternative</li>
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on" target="_blank" rel="noopener">www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on</a></span>
+      <div class="kw"><span>ChatGPT</span><span>Skydive</span><span>voice control</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">12</span>
+      <h2><a href="https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview" target="_blank" rel="noopener">OpenAI&#x27;s Thibault Sottiaux says AI agents need to get simpler</a></h2>
+      <span class="score"><span class="dot">●●</span><span class="off">○○○</span> <span>2/5</span></span>
+    </div>
+    <p class="summary">In an interview with The Verge, OpenAI&#x27;s Thibault Sottiaux discusses how agents should become simpler as the industry moves to handling real-world tasks.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview" target="_blank" rel="noopener">www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview</a></span>
+      <div class="kw"><span>agents</span><span>OpenAI</span><span>Codex</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">13</span>
+      <h2><a href="https://openai.com/business/customer-stories/meesho-code-review-codex" target="_blank" rel="noopener">Meesho uses GPT-6.1 Sol and Codex SDK to auto-clear low-risk PRs</a></h2>
+      <span class="score"><span class="dot">●●</span><span class="off">○○○</span> <span>2/5</span></span>
+    </div>
+    <p class="summary">Meesho built a code review system with GPT-6.1 Sol and the Codex SDK that checks for proven bugs and flags higher-risk changes for human review.</p>
+    <ul class="points">
+      <li>Brex is testing OpenAI&#x27;s Daybreak for application security reviews, focusing on alert prioritization</li>
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://openai.com/business/customer-stories/meesho-code-review-codex" target="_blank" rel="noopener">openai.com/business/customer-stories/meesho-code-review-codex</a></span>
+      <div class="kw"><span>Codex</span><span>GPT-6.1 Sol</span><span>code review</span><span>Daybreak</span></div>
+    </div>
+  </article>
+  <div class="cat-head">Google Gemini / DeepMind</div>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">14</span>
+      <h2><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" target="_blank" rel="noopener">Google launches Gemini Titanium, its first dedicated frontier cyber model</a></h2>
+      <span class="score"><span class="dot">●●●●</span><span class="off">○</span> <span>4/5</span></span>
+    </div>
+    <p class="summary">Google says Titanium is its first dedicated frontier cyber model and was used to help researchers uncover zero-day vulnerabilities in critical systems. A shattered.io headline puts the count at 140 Chromium flaws; that figure was not checked against Google&#x27;s post.</p>
+    <ul class="points">
+      <li>Wiz published its own piece on Titanium for penetration testing</li>
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" target="_blank" rel="noopener">blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense</a></span>
+      <div class="kw"><span>Gemini Titanium</span><span>cyber</span><span>zero-day</span><span>pentest</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">15</span>
+      <h2><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" target="_blank" rel="noopener">Gemini Live 1 goes GA and Gemini Live Duplex 1 launches</a></h2>
+      <span class="score"><span class="dot">●●●●</span><span class="off">○</span> <span>4/5</span></span>
+    </div>
+    <p class="summary">Gemini Live 1 (gemini-live-1) is generally available on Free and Paid tiers for real-time audio and video, with 70+ languages and over 2,000 preset voices. Gemini Live Duplex 1 is a full-duplex model on v1beta that listens, sees 1 FPS camera or screen video, and speaks with natural backchannels and barge-in.</p>
+    <ul class="points">
+      <li>New Live Interactions API adds WebRTC and WebSocket streaming with ephemeral auth tokens</li>
+      <li>gemini-4-live stays active with no announced shutdown date</li>
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" target="_blank" rel="noopener">blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1</a></span>
+      <div class="kw"><span>Gemini Live</span><span>Duplex</span><span>voice</span><span>WebRTC</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">16</span>
+      <h2><a href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank" rel="noopener">Gemini 4 Argon deprecated; Gemini Decision 2 released</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">From Dec 15 requests to gemini-4-argon from existing projects are routed to gemini-4-carbon at Carbon rates, and new projects cannot call Argon. Gemini Decision 2 (gemini-decision-2) was released the same day.</p>
+    <ul class="points">
+      <li>Update model strings to gemini-4-carbon, or gemini-4-neon for faster responses</li>
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank" rel="noopener">ai.google.dev/gemini-api/docs/changelog</a></span>
+      <div class="kw"><span>Gemini 4</span><span>deprecation</span><span>Carbon</span><span>Decision 2</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">17</span>
+      <h2><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/" target="_blank" rel="noopener">Google introduces a new Gemini agent and a Flow creative agent preview</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">Google published Meet the new Gemini agent, built to stay steps ahead. It also previewed a more helpful creative agent in Google Flow on Dec 15. The feed items carry no further detail.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/" target="_blank" rel="noopener">blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview</a></span>
+      <div class="kw"><span>Gemini agent</span><span>Google Flow</span><span>creative agent</span></div>
+    </div>
+  </article>
+  <div class="cat-head">xAI / Grok</div>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">18</span>
+      <h2><a href="https://news.google.com/rss/articles/CBMivAJBVV95cUxQcnZVZnZpYjhsRmlwckR5Z2EwcmlBNWFlZURpTmx5RUJiRnhmUEhVb3F4OHlSUk1oMUNsQXVOalhyRXBaWWhXc0doT040MkJPNjFKNWtpbXNwWFZqMU40dGZ1NDN0b0JnMy1SVTJlUjlzaHQwTUxfX2tSRERRb1R2SmktNzZIVWZxV1FLLXE3QlpsYVdWVGloczd2NS1pLXBZQnh6d1NMRlo5R1VveENFclAwWVpEMHJWVHk0U3N4SUhCc0Nwek0zUkhpVElZQWo0RllvQnZTUnQ2OTktZEs3OGpCRUdheUxhVHViTzU3Nlh2bkgxSmF2SXk2cENKWkM3UUt5bU1yQ3dDemZKUGpyVUhSTW5rNk9iVDhPSTBucGI2OUg4LUd5RVlReTB3YnlaX2tCR2JnMk91T2U3?oc=5" target="_blank" rel="noopener">Federal panel consolidates Grok abuse-imagery lawsuits in Arkansas</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">The Judicial Panel on Multidistrict Litigation consolidated roughly 20 Grok CSAM lawsuits against SpaceX Super Intelligence in the Western District of Arkansas. Mashable reports more plaintiffs are emerging.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://news.google.com/rss/articles/CBMivAJBVV95cUxQcnZVZnZpYjhsRmlwckR5Z2EwcmlBNWFlZURpTmx5RUJiRnhmUEhVb3F4OHlSUk1oMUNsQXVOalhyRXBaWWhXc0doT040MkJPNjFKNWtpbXNwWFZqMU40dGZ1NDN0b0JnMy1SVTJlUjlzaHQwTUxfX2tSRERRb1R2SmktNzZIVWZxV1FLLXE3QlpsYVdWVGloczd2NS1pLXBZQnh6d1NMRlo5R1VveENFclAwWVpEMHJWVHk0U3N4SUhCc0Nwek0zUkhpVElZQWo0RllvQnZTUnQ2OTktZEs3OGpCRUdheUxhVHViTzU3Nlh2bkgxSmF2SXk2cENKWkM3UUt5bU1yQ3dDemZKUGpyVUhSTW5rNk9iVDhPSTBucGI2OUg4LUd5RVlReTB3YnlaX2tCR2JnMk91T2U3?oc=5" target="_blank" rel="noopener">news.google.com/rss/articles/CBMivAJBVV95cUxQcnZVZnZpYjhsRmlwckR5Z2EwcmlBNWFlZURpTmx5RUJiRnhmUEhVb3F4OHlSUk1oMUNsQXVOalhyRXBaWWhXc0doT040MkJPNjFKNWtpbXNwWFZqMU40dGZ1NDN0b0JnMy1SVTJlUjlzaHQwTUxfX2tSRERRb1R2SmktNzZIVWZxV1FLLXE3QlpsYVdWVGloczd2NS1pLXBZQnh6d1NMRlo5R1VveENFclAwWVpEMHJWVHk0U3N4SUhCc0Nwek0zUkhpVElZQWo0RllvQnZTUnQ2OTktZEs3OGpCRUdheUxhVHViTzU3Nlh2bkgxSmF2SXk2cENKWkM3UUt5bU1yQ3dDemZKUGpyVUhSTW5rNk9iVDhPSTBucGI2OUg4LUd5RVlReTB3YnlaX2tCR2JnMk91T2U3?oc=5</a></span>
+      <div class="kw"><span>Grok</span><span>lawsuits</span><span>MDL</span><span>SpaceX</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">19</span>
+      <h2><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE00QmxjVGVqaWRzU09uMzJoQXpodHIya2hnUDg2MWlfcG0xNWdlZ3lrQXgtcHFwbG9jaHNkb1V6MG9IS2htWmIzNVhwM0E5dEdrZnJXZUJuN3NnYmFFMWVEVHRuNllzMHdhd1NaN040U1l6VzFLMERpRTJvSnNTUQ?oc=5" target="_blank" rel="noopener">Microsoft&#x27;s Grok setting defaults to on Jan. 21</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">UC Today reports a Microsoft Grok setting will default to on from Jan. 21 and tells admins to decide now.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE00QmxjVGVqaWRzU09uMzJoQXpodHIya2hnUDg2MWlfcG0xNWdlZ3lrQXgtcHFwbG9jaHNkb1V6MG9IS2htWmIzNVhwM0E5dEdrZnJXZUJuN3NnYmFFMWVEVHRuNllzMHdhd1NaN040U1l6VzFLMERpRTJvSnNTUQ?oc=5" target="_blank" rel="noopener">news.google.com/rss/articles/CBMifkFVX3lxTE00QmxjVGVqaWRzU09uMzJoQXpodHIya2hnUDg2MWlfcG0xNWdlZ3lrQXgtcHFwbG9jaHNkb1V6MG9IS2htWmIzNVhwM0E5dEdrZnJXZUJuN3NnYmFFMWVEVHRuNllzMHdhd1NaN040U1l6VzFLMERpRTJvSnNTUQ?oc=5</a></span>
+      <div class="kw"><span>Grok</span><span>Microsoft</span><span>admin</span><span>default setting</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">20</span>
+      <h2><a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMDJJa18yUEVjbjdyRGRyMlZEcmI0bFpxVVA2U2x0bU9Ia2hzSEYwUldENEphTUExa2pRckxMMTNhdTF5OFlsV05Vak1QY3JUSnRrMm16SGdWYlFoalJhcm5uU1R3djBxMDZKTnM0ZVVsZ1JDYlVIRktYNWUzTW1CWm43MFNBWEVIVF9rU2ZtbGRKeVdYa0YwVGZ6QmItbVdEenpwRE12V2pTT0RFaERaWWhMd2h4M1Q2a2VXdWl0ajNMV0lwNDlkYjlEcTdnV09Bd21F?oc=5" target="_blank" rel="noopener">Tesla 2026 Holiday Update leans on Grok for in-car voice</a></h2>
+      <span class="score"><span class="dot">●●</span><span class="off">○○○</span> <span>2/5</span></span>
+    </div>
+    <p class="summary">The Holiday Update retires legacy voice commands in favor of Grok, and Tesla made it easier to talk to Grok in the car.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMDJJa18yUEVjbjdyRGRyMlZEcmI0bFpxVVA2U2x0bU9Ia2hzSEYwUldENEphTUExa2pRckxMMTNhdTF5OFlsV05Vak1QY3JUSnRrMm16SGdWYlFoalJhcm5uU1R3djBxMDZKTnM0ZVVsZ1JDYlVIRktYNWUzTW1CWm43MFNBWEVIVF9rU2ZtbGRKeVdYa0YwVGZ6QmItbVdEenpwRE12V2pTT0RFaERaWWhMd2h4M1Q2a2VXdWl0ajNMV0lwNDlkYjlEcTdnV09Bd21F?oc=5" target="_blank" rel="noopener">news.google.com/rss/articles/CBMi0wFBVV95cUxQMDJJa18yUEVjbjdyRGRyMlZEcmI0bFpxVVA2U2x0bU9Ia2hzSEYwUldENEphTUExa2pRckxMMTNhdTF5OFlsV05Vak1QY3JUSnRrMm16SGdWYlFoalJhcm5uU1R3djBxMDZKTnM0ZVVsZ1JDYlVIRktYNWUzTW1CWm43MFNBWEVIVF9rU2ZtbGRKeVdYa0YwVGZ6QmItbVdEenpwRE12V2pTT0RFaERaWWhMd2h4M1Q2a2VXdWl0ajNMV0lwNDlkYjlEcTdnV09Bd21F?oc=5</a></span>
+      <div class="kw"><span>Tesla</span><span>Grok</span><span>voice commands</span></div>
+    </div>
+  </article>
+  <div class="cat-head">Other AI industry</div>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">21</span>
+      <h2><a href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/" target="_blank" rel="noopener">Meta&#x27;s Muse can now make images and video and reaches AI glasses</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">Users of Meta&#x27;s Muse agent can generate images and video and share them across Meta&#x27;s apps. Muse is rolling out on Meta AI glasses in the US as a beta with a custom wake word and connected apps, and the Muse app launched on iOS in India.</p>
+    <ul class="points">
+      <li>Glasses wearers can continue conversations across devices</li>
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/" target="_blank" rel="noopener">techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop</a></span>
+      <div class="kw"><span>Meta</span><span>Muse</span><span>AI glasses</span><span>image generation</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">22</span>
+      <h2><a href="https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/" target="_blank" rel="noopener">Cognition acquires Zellic, its second cyber acquisition in two months</a></h2>
+      <span class="score"><span class="dot">●●</span><span class="off">○○○</span> <span>2/5</span></span>
+    </div>
+    <p class="summary">The maker of the Devin coding agent has acquired Zellic as it builds out cybersecurity offerings.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/" target="_blank" rel="noopener">techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months</a></span>
+      <div class="kw"><span>Cognition</span><span>Devin</span><span>Zellic</span><span>acquisition</span></div>
+    </div>
+  </article>
+  <div class="sec-head">General tech</div>
+  <div class="cat-head">AI / ML</div>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">23</span>
+      <h2><a href="https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity" target="_blank" rel="noopener">Four states sue AI giants to halt ultrahazardous frontier AI development</a></h2>
+      <span class="score"><span class="dot">●●●●●</span> <span>5/5</span></span>
+    </div>
+    <p class="summary">Four states are suing OpenAI, Anthropic, Google, Meta and SpaceX to stop development of increasingly powerful AI models they say threaten public safety. TechCrunch says the attorneys general are using long-standing negligence and public nuisance law instead of waiting for new safety legislation.</p>
+    <ul class="points">
+      <li>Lawsuit first reported by The New York Times</li>
+      <li>AGs say new laws are not needed</li>
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity" target="_blank" rel="noopener">www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</a></span>
+      <div class="kw"><span>state AGs</span><span>lawsuit</span><span>frontier AI</span><span>public nuisance</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">24</span>
+      <h2><a href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/" target="_blank" rel="noopener">Former researchers allege OpenAI and Anthropic bent safety standards to stay competitive</a></h2>
+      <span class="score"><span class="dot">●●●●</span><span class="off">○</span> <span>4/5</span></span>
+    </div>
+    <p class="summary">Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressure, employee financial incentives and competition undermine the companies&#x27; ability to police their own AI safety practices.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/" target="_blank" rel="noopener">techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive</a></span>
+      <div class="kw"><span>AI safety</span><span>OpenAI</span><span>Anthropic</span><span>sworn statements</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">25</span>
+      <h2><a href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/" target="_blank" rel="noopener">Allstate admits its massive outage was caused by AI-driven cyberattacks</a></h2>
+      <span class="score"><span class="dot">●●●●</span><span class="off">○</span> <span>4/5</span></span>
+    </div>
+    <p class="summary">Allstate says it is still investigating the scope and impact of the incident and does not expect a material financial impact.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/" target="_blank" rel="noopener">techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks</a></span>
+      <div class="kw"><span>Allstate</span><span>AI cyberattack</span><span>outage</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">26</span>
+      <h2><a href="https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/" target="_blank" rel="noopener">Cyera raises $1B at a $20B valuation for agent safety</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">Cyera sells a software platform to monitor and approve agent behavior. The raise values the cybersecurity startup at $20 billion.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/" target="_blank" rel="noopener">techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b</a></span>
+      <div class="kw"><span>Cyera</span><span>agent security</span><span>funding</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">27</span>
+      <h2><a href="https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/" target="_blank" rel="noopener">Ramp raises $3B at a $78B valuation</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">Ramp&#x27;s valuation nearly doubled in six months. This is its third fundraise this year, to expand its financial operations platform and AI tools.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/" target="_blank" rel="noopener">techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise</a></span>
+      <div class="kw"><span>Ramp</span><span>funding</span><span>fintech</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">28</span>
+      <h2><a href="https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc" target="_blank" rel="noopener">Google lets schools switch off AI in Search after $1B FTC settlement</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">Google reversed its policy requiring AI overviews and other AI features in school-focused products. Google had claimed AI and Search were too integrated to disable AI without losing Search.</p>
+    <ul class="points">
+      <li>Settlement with the FTC is reported at $1B</li>
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc" target="_blank" rel="noopener">www.theverge.com/policy/1057620/google-search-ai-schools-ftc</a></span>
+      <div class="kw"><span>Google</span><span>FTC</span><span>schools</span><span>AI Overviews</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">29</span>
+      <h2><a href="https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai" target="_blank" rel="noopener">Adobe adds a setting to turn off generative AI in Photoshop and Lightroom</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">The new setting turns off all generative AI features in Creative Cloud, starting with Photoshop and Lightroom, including Generative Fill. It follows photographer complaints about AI editing tools and image authenticity.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai" target="_blank" rel="noopener">www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai</a></span>
+      <div class="kw"><span>Adobe</span><span>generative AI</span><span>opt-out</span><span>Photoshop</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">30</span>
+      <h2><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkVPZVNBbklBa1JYN0lxSldjeG1FVmx2RjQ4c2FURFphUng0UjRXSFhDSXJrMkJ0MFE0OElDZDB1TG5KZ0ZueW1YRGJtUmc2WEljc0pwcW5OZ0MtR2N4RHk0UlNIRUlyRUl6SG1yUUZjOUJ3VjJVYU51Q2ZOZFk5elpZS095ZW9mZWlEM0w4REtaY3dDVGpNc2hvRzFJajhZc1NOOUJaRE1nRURyY1pibEpTemFmNzY5ZjZWXzg2UEhRZEFwX3Y1MHRyUDVGTDRKMUR2N082RVlfdw?oc=5" target="_blank" rel="noopener">Physical Intelligence unveils a new robot brain</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">Fortune reports Physical Intelligence unveiled a new robot brain as OpenAI&#x27;s Skydive fuels talk of a ChatGPT moment for robotics.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkVPZVNBbklBa1JYN0lxSldjeG1FVmx2RjQ4c2FURFphUng0UjRXSFhDSXJrMkJ0MFE0OElDZDB1TG5KZ0ZueW1YRGJtUmc2WEljc0pwcW5OZ0MtR2N4RHk0UlNIRUlyRUl6SG1yUUZjOUJ3VjJVYU51Q2ZOZFk5elpZS095ZW9mZWlEM0w4REtaY3dDVGpNc2hvRzFJajhZc1NOOUJaRE1nRURyY1pibEpTemFmNzY5ZjZWXzg2UEhRZEFwX3Y1MHRyUDVGTDRKMUR2N082RVlfdw?oc=5" target="_blank" rel="noopener">news.google.com/rss/articles/CBMi2gFBVV95cUxNRkVPZVNBbklBa1JYN0lxSldjeG1FVmx2RjQ4c2FURFphUng0UjRXSFhDSXJrMkJ0MFE0OElDZDB1TG5KZ0ZueW1YRGJtUmc2WEljc0pwcW5OZ0MtR2N4RHk0UlNIRUlyRUl6SG1yUUZjOUJ3VjJVYU51Q2ZOZFk5elpZS095ZW9mZWlEM0w4REtaY3dDVGpNc2hvRzFJajhZc1NOOUJaRE1nRURyY1pibEpTemFmNzY5ZjZWXzg2UEhRZEFwX3Y1MHRyUDVGTDRKMUR2N082RVlfdw?oc=5</a></span>
+      <div class="kw"><span>Physical Intelligence</span><span>robotics</span><span>foundation model</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">31</span>
+      <h2><a href="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout" target="_blank" rel="noopener">AI agents sidetracked by Tetris and Breakout during security assessments</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">In an experiment, AI agents assessing an AWS environment spent significant time and resources on video games. The test was meant to show whether such distractions could slow AI-driven cyberattacks.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout" target="_blank" rel="noopener">www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout</a></span>
+      <div class="kw"><span>AI agents</span><span>cyberattacks</span><span>experiment</span><span>AWS</span></div>
+    </div>
+  </article>
+  <div class="cat-head">Hard tech</div>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">32</span>
+      <h2><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWlOdUxGRVEyQzFvbmJITVNrVjBGRDhSY0lzT3pjeU5ud2dDUmtOdlRyZEZ4RFREY3VUMWZtOGd1azBSajQtTW51OUs4RmFxV3p6azA1b0hzVlNEaGJwNVVNa2t0NDlrMWtLS0tXSmRILUlSYTczNmkyQ0JFMHpNaUlxQmN2aUFFN3VtOTI2RFpXVlNmNnhjTTZpQVVIMlpUQWp3SmxtQ3FPa1k?oc=5" target="_blank" rel="noopener">Planned US data center gas plants surge 76%, report says</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">Reuters reports planned gas-fired plants for US data centers jumped 76%.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWlOdUxGRVEyQzFvbmJITVNrVjBGRDhSY0lzT3pjeU5ud2dDUmtOdlRyZEZ4RFREY3VUMWZtOGd1azBSajQtTW51OUs4RmFxV3p6azA1b0hzVlNEaGJwNVVNa2t0NDlrMWtLS0tXSmRILUlSYTczNmkyQ0JFMHpNaUlxQmN2aUFFN3VtOTI2RFpXVlNmNnhjTTZpQVVIMlpUQWp3SmxtQ3FPa1k?oc=5" target="_blank" rel="noopener">news.google.com/rss/articles/CBMiqwFBVV95cUxQcWlOdUxGRVEyQzFvbmJITVNrVjBGRDhSY0lzT3pjeU5ud2dDUmtOdlRyZEZ4RFREY3VUMWZtOGd1azBSajQtTW51OUs4RmFxV3p6azA1b0hzVlNEaGJwNVVNa2t0NDlrMWtLS0tXSmRILUlSYTczNmkyQ0JFMHpNaUlxQmN2aUFFN3VtOTI2RFpXVlNmNnhjTTZpQVVIMlpUQWp3SmxtQ3FPa1k?oc=5</a></span>
+      <div class="kw"><span>data centers</span><span>gas power</span><span>energy</span></div>
+    </div>
+  </article>
+  <article class="item">
+    <div class="item-top">
+      <span class="rank">33</span>
+      <h2><a href="https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/" target="_blank" rel="noopener">Nvidia&#x27;s Jensen Huang scandal: updated timeline</a></h2>
+      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
+    </div>
+    <p class="summary">TechCrunch updated its timeline of events since Nvidia co-founder and CEO Jensen Huang&#x27;s resignation and reinstatement.</p>
+    <ul class="points">
+
+    </ul>
+    <div class="foot">
+      <span class="src"><a href="https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/" target="_blank" rel="noopener">techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline</a></span>
+      <div class="kw"><span>Nvidia</span><span>Jensen Huang</span><span>governance</span></div>
+    </div>
+  </article>
+  </section>
+  <section class="day" id="day-2026-12-16" role="tabpanel" hidden>
   <p class="day-sum">19 AI industry · 4 general tech</p>
   <div class="sec-head">AI industry</div>
   <div class="cat-head">Anthropic / Claude</div>
@@ -2382,479 +2898,7 @@
     </div>
   </article>
   </section>
-  <section class="day" id="day-2026-12-10" role="tabpanel" hidden>
-  <p class="day-sum">20 AI industry · 9 general tech</p>
-  <div class="sec-head">AI industry</div>
-  <div class="cat-head">Anthropic / Claude</div>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">01</span>
-      <h2><a href="https://www.bleepingcomputer.com/news/artificial-intelligence" target="_blank" rel="noopener">Anthropic bans using Claude to break widely used cryptography</a></h2>
-      <span class="score"><span class="dot">●●●●●</span> <span>5/5</span></span>
-    </div>
-    <p class="summary">Anthropic updated its Usage Policy to prohibit using Claude to develop novel or improved methods of breaking widely used cryptography, or to solve the math problems its security relies on. The move comes amid concern over a reported weakness in elliptic curve cryptography. Anthropic and OpenAI also published a joint statement on recent cryptography advances, including weaknesses Anthropic researchers found while testing unreleased models. Some cryptographers have pushed back on the ban.</p>
-    <ul class="points">
-      <li>Policy took effect Dec 8 with new cyber safeguards for cryptanalysis</li>
-      <li>Joint Anthropic/OpenAI statement (Dec 5) backs the US call for fast post-quantum migration</li>
-      <li>Cryptographers have criticised the ban</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://www.bleepingcomputer.com/news/artificial-intelligence" target="_blank" rel="noopener">www.bleepingcomputer.com/news/artificial-intelligence</a></span>
-      <div class="kw"><span>cryptography</span><span>usage policy</span><span>ECC</span><span>safeguards</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">02</span>
-      <h2><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Joint statement from Anthropic and OpenAI on advances in cryptography</a></h2>
-      <span class="score"><span class="dot">●●●●</span><span class="off">○</span> <span>4/5</span></span>
-    </div>
-    <p class="summary">Anthropic published a joint statement with OpenAI on recent advances in cryptography. It includes weaknesses Anthropic researchers separately found while testing unreleased models. Both support the US government&#x27;s call to move quickly to post-quantum standards.</p>
-    <ul class="points">
-      <li>Weaknesses found while testing unreleased models</li>
-      <li>Supports rapid post-quantum standards migration</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">www.anthropic.com/news</a></span>
-      <div class="kw"><span>post-quantum</span><span>cryptography</span><span>OpenAI</span><span>joint statement</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">03</span>
-      <h2><a href="https://claude.com/resources/articles/explore-artifacts" target="_blank" rel="noopener">Claude launches Explore page for sharing artifacts</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">Anthropic announced Explore, a page where users can find artifacts created by colleagues. It also ships a curated page of public artifacts. Hacker News described it as a Claude artifacts app store.</p>
-    <ul class="points">
-      <li>Find artifacts made by colleagues</li>
-      <li>Curated public artifacts page included</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://claude.com/resources/articles/explore-artifacts" target="_blank" rel="noopener">claude.com/resources/articles/explore-artifacts</a></span>
-      <div class="kw"><span>artifacts</span><span>Claude</span><span>Explore</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">04</span>
-      <h2><a href="https://docs.anthropic.com/en/release-notes/overview" target="_blank" rel="noopener">Claude Platform: async tools, custom-tool permission policies, IP allowlist Admin API</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">Dec 9 release notes add async tools on the Messages API: a slow tool call can return a tool_result with status &quot;running&quot; while Claude keeps working. Claude Managed Agents gets async tools in beta and permission policies (auto or always_ask) on custom tools. The Admin API can now read and replace the IP allowlist (beta), and the Compliance API shows Microsoft Purview sensitivity labels.</p>
-    <ul class="points">
-      <li>Async tools use a new wait tool in the tools list</li>
-      <li>Custom tools with no policy now show always_allow; update ant before the next ant apply</li>
-      <li>Connectors API for Enterprise orgs in beta</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://docs.anthropic.com/en/release-notes/overview" target="_blank" rel="noopener">docs.anthropic.com/en/release-notes/overview</a></span>
-      <div class="kw"><span>async tools</span><span>Managed Agents</span><span>Admin API</span><span>release notes</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">05</span>
-      <h2><a href="https://status.anthropic.com" target="_blank" rel="noopener">Claude status incidents: Fable 5.2 degraded, elevated errors, iOS purchases</a></h2>
-      <span class="score"><span class="dot">●●</span><span class="off">○○○</span> <span>2/5</span></span>
-    </div>
-    <p class="summary">Anthropic&#x27;s status page lists several recent incidents. These include degraded performance for Claude Fable 5.2, elevated errors for multiple models, and delayed arrival of purchased credits. Some users could not make purchases in the iOS app, and the Microsoft 365 add-in was missing for some.</p>
-    <ul class="points">
-      <li>Degraded performance for Claude Fable 5.2</li>
-      <li>Delayed purchased credits; iOS purchase failures</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://status.anthropic.com" target="_blank" rel="noopener">status.anthropic.com</a></span>
-      <div class="kw"><span>incident</span><span>Fable 5.2</span><span>status</span></div>
-    </div>
-  </article>
-  <div class="cat-head">OpenAI / ChatGPT</div>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">06</span>
-      <h2><a href="https://openai.com/index/violence-interventions-in-chatgpt" target="_blank" rel="noopener">ChatGPT adds interventions for conversations showing risk of violence</a></h2>
-      <span class="score"><span class="dot">●●●●</span><span class="off">○</span> <span>4/5</span></span>
-    </div>
-    <p class="summary">OpenAI, working with Moonshot, detailed new ChatGPT safeguards for conversations that show persistent and concerning interest in violence. They include in-chat warnings, ending conversations and temporary account pauses. The Verge notes the rollout comes amid lawsuits.</p>
-    <ul class="points">
-      <li>In-chat warnings and temporary account pauses</li>
-      <li>Built with Moonshot</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://openai.com/index/violence-interventions-in-chatgpt" target="_blank" rel="noopener">openai.com/index/violence-interventions-in-chatgpt</a></span>
-      <div class="kw"><span>safety</span><span>ChatGPT</span><span>violence</span><span>safeguards</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">07</span>
-      <h2><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use" target="_blank" rel="noopener">OpenAI research on water and electricity used by AI queries</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">OpenAI published research estimating the energy, water and emissions used to answer ChatGPT and Codex queries. The post covers findings, methodology and limits. It drew heavy discussion on Hacker News.</p>
-    <ul class="points">
-      <li>Covers ChatGPT and Codex queries</li>
-      <li>Includes methodology and limits</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use" target="_blank" rel="noopener">openai.com/index/how-much-water-and-electricity-does-ai-use</a></span>
-      <div class="kw"><span>energy</span><span>water</span><span>emissions</span><span>research</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">08</span>
-      <h2><a href="https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WNVE2dmxuVmNpSEVfZWVOQ0pFTjRHWmY1b21RUWl0bDdWc0xqdVVWajVfQ0hSazd3TjA4SkxNTHhPSlVIQXZz?oc=5" target="_blank" rel="noopener">OpenAI Dots personal agents reach ChatGPT Plus and Europe</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">Press reports say OpenAI&#x27;s Dots personal agents are expanding to ChatGPT Plus and to Europe. The detail comes from secondary sources only.</p>
-    <ul class="points">
-      <li>Now on ChatGPT Plus</li>
-      <li>Available in Europe</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WNVE2dmxuVmNpSEVfZWVOQ0pFTjRHWmY1b21RUWl0bDdWc0xqdVVWajVfQ0hSazd3TjA4SkxNTHhPSlVIQXZz?oc=5" target="_blank" rel="noopener">news.google.com/rss/articles/CBMiR0FVX3lxTE1WNVE2dmxuVmNpSEVfZWVOQ0pFTjRHWmY1b21RUWl0bDdWc0xqdVVWajVfQ0hSazd3TjA4SkxNTHhPSlVIQXZz?oc=5</a></span>
-      <div class="kw"><span>Dots</span><span>ChatGPT Plus</span><span>agents</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">09</span>
-      <h2><a href="https://openai.com/index/mazda-openai-automotive-design-astra" target="_blank" rel="noopener">Mazda and OpenAI explore AI agents for automotive design (Astra)</a></h2>
-      <span class="score"><span class="dot">●●</span><span class="off">○○○</span> <span>2/5</span></span>
-    </div>
-    <p class="summary">Mazda and OpenAI are using AI agents for automotive design, running simulations to test crash components and improve aerodynamics.</p>
-    <ul class="points">
-      <li>Crash-component and aerodynamics simulation</li>
-      <li>Informs future research</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://openai.com/index/mazda-openai-automotive-design-astra" target="_blank" rel="noopener">openai.com/index/mazda-openai-automotive-design-astra</a></span>
-      <div class="kw"><span>Mazda</span><span>Astra</span><span>agents</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">10</span>
-      <h2><a href="https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/" target="_blank" rel="noopener">ChatGPT back as top free iPhone app in the US</a></h2>
-      <span class="score"><span class="dot">●●</span><span class="off">○○○</span> <span>2/5</span></span>
-    </div>
-    <p class="summary">ChatGPT is again Apple&#x27;s most downloaded free iPhone app in the US. Google Gemini ranks second, followed by TikTok and WhatsApp.</p>
-    <ul class="points">
-      <li>Gemini is second</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/" target="_blank" rel="noopener">techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us</a></span>
-      <div class="kw"><span>ChatGPT</span><span>App Store</span><span>Gemini</span></div>
-    </div>
-  </article>
-  <div class="cat-head">Google Gemini / DeepMind</div>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">11</span>
-      <h2><a href="https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" target="_blank" rel="noopener">Google rolls out Gemini agent for work and Gemini &#x27;minis&#x27;</a></h2>
-      <span class="score"><span class="dot">●●●●●</span> <span>5/5</span></span>
-    </div>
-    <p class="summary">Google is rolling out the Gemini agent globally. It is a work-focused agent that completes tasks inside Google Workspace and connected services such as Slack. Users can also build specialized &#x27;Minis&#x27; agents for individual or team use. Google Cloud and Salesforce launched Geminiforce for sellers.</p>
-    <ul class="points">
-      <li>Gemini agent now global</li>
-      <li>Minis for personal or team use</li>
-      <li>Geminiforce launched with Salesforce</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" target="_blank" rel="noopener">www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis</a></span>
-      <div class="kw"><span>Gemini agent</span><span>minis</span><span>Workspace</span><span>agents</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">12</span>
-      <h2><a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/" target="_blank" rel="noopener">Nano Banana 3 launches in Gemini app, Flow and API (GA)</a></h2>
-      <span class="score"><span class="dot">●●●●</span><span class="off">○</span> <span>4/5</span></span>
-    </div>
-    <p class="summary">Google launched Nano Banana 3 with a new image experience in the Gemini app, including custom styles, and in Google Flow. The Gemini API made gemini-nano-banana-3 generally available on the paid tier. It adds native alpha transparency, layer decomposition, segmentation, 2K/4K/8K output, layered SVG generation and hard-mask editing.</p>
-    <ul class="points">
-      <li>No Free tier</li>
-      <li>Up to 8K output with grounding and thinking levels</li>
-      <li>Nano Banana 2.1 stays available with no shutdown date</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/" target="_blank" rel="noopener">blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app</a></span>
-      <div class="kw"><span>Nano Banana 3</span><span>image generation</span><span>Gemini API</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">13</span>
-      <h2><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener">Google AI Ultra plan usable in third-party coding agents</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">Google says AI Ultra subscribers can use Gemini 4 directly in participating coding agents. Named agents include Amp Code, Vercel&#x27;s fx, Hermes Agent, omp, OpenClaw, OpenCode and Pi.</p>
-    <ul class="points">
-      <li>Gemini 4 access via Ultra plan</li>
-      <li>Seven participating agents named</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener">blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents</a></span>
-      <div class="kw"><span>AI Ultra</span><span>coding agents</span><span>Gemini 4</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">14</span>
-      <h2><a href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank" rel="noopener">Managed Agents Dashboard added to Google AI Studio</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">Google launched a Managed Agents Dashboard in AI Studio (Observe &gt; Agents) to observe, configure, trigger and debug API-deployed Gemini Managed Agents. It shows interactions with tool calls and token usage, cron and webhook triggers, workspace files and network allowlists.</p>
-    <ul class="points">
-      <li>Inline config editing</li>
-      <li>Run scheduled triggers on demand</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank" rel="noopener">ai.google.dev/gemini-api/docs/changelog</a></span>
-      <div class="kw"><span>Managed Agents</span><span>AI Studio</span><span>Gemini API</span></div>
-    </div>
-  </article>
-  <div class="cat-head">xAI / Grok</div>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">15</span>
-      <h2><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaTVzZFdCSGN4bTBJb09nWlVOTC1UUjhhckNITl9SZlRzTmRlQ0c5WUtHU0RHTGFRaWZFbDhyc3I0LWw0SFpKREE5eGdjWXZzaFdnQTR3S3B6d2FEY2xILVZWOTAtZGUtYXQ1MjNlejJHREpsMUtRb0wyYjZ4WHY3UjVydUw2NGZjTkZjc0RSUjRydG93YkoxSDRoNEN2TDhOc2xoT2xlcWZFaVZCNGo5OVZTbV9CekVvT1NpeDBoRzg?oc=5" target="_blank" rel="noopener">New York Times sues SpaceX AI unit over Grok</a></h2>
-      <span class="score"><span class="dot">●●●●</span><span class="off">○</span> <span>4/5</span></span>
-    </div>
-    <p class="summary">The New York Times sued SpaceX&#x27;s AI unit, alleging Grok copyright infringement. Reports say it seeks destruction of Grok models and to stop Grok from taking news in real time.</p>
-    <ul class="points">
-      <li>Seeks destruction of Grok models, per law commentary</li>
-      <li>Defendant is SpaceX, which houses xAI</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaTVzZFdCSGN4bTBJb09nWlVOTC1UUjhhckNITl9SZlRzTmRlQ0c5WUtHU0RHTGFRaWZFbDhyc3I0LWw0SFpKREE5eGdjWXZzaFdnQTR3S3B6d2FEY2xILVZWOTAtZGUtYXQ1MjNlejJHREpsMUtRb0wyYjZ4WHY3UjVydUw2NGZjTkZjc0RSUjRydG93YkoxSDRoNEN2TDhOc2xoT2xlcWZFaVZCNGo5OVZTbV9CekVvT1NpeDBoRzg?oc=5" target="_blank" rel="noopener">news.google.com/rss/articles/CBMiwAFBVV95cUxPaTVzZFdCSGN4bTBJb09nWlVOTC1UUjhhckNITl9SZlRzTmRlQ0c5WUtHU0RHTGFRaWZFbDhyc3I0LWw0SFpKREE5eGdjWXZzaFdnQTR3S3B6d2FEY2xILVZWOTAtZGUtYXQ1MjNlejJHREpsMUtRb0wyYjZ4WHY3UjVydUw2NGZjTkZjc0RSUjRydG93YkoxSDRoNEN2TDhOc2xoT2xlcWZFaVZCNGo5OVZTbV9CekVvT1NpeDBoRzg?oc=5</a></span>
-      <div class="kw"><span>Grok</span><span>lawsuit</span><span>copyright</span><span>NYT</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">16</span>
-      <h2><a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdUxwcXVDVkc5UjVKcWUzXzgtWWg2RGNwN1Qxc0NJOTJYWkx2LUMzN1BOZFhhX3Rfb0ZpUVJTbFpKMW5WaHZPaUxIRXdDeWRJTEh2cTEtanJzZXg5ZGw4QUFnTTlDcVdydFBaMEthbDFVc1pSY2l0RWxhSlBmS1VmbVNOM3RUZnA1bV9zZEJoRFBCeXp6VV9reFBjczFBRFA2OWM1a1p6Y1Nyc04xaWRqbzBkUWZIWmRsNkNFR3JicGRkelhDcHc2ZVNhdzJNaUplaExZ?oc=5" target="_blank" rel="noopener">Tesla adds Grok to Intel Model 3 and Model Y</a></h2>
-      <span class="score"><span class="dot">●●</span><span class="off">○○○</span> <span>2/5</span></span>
-    </div>
-    <p class="summary">Tesla is adding Grok to Intel-based Model 3 and Model Y cars. Requests run on xAI cloud servers rather than on the car&#x27;s chips.</p>
-    <ul class="points">
-      <li>Cloud-processed, not on-device</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdUxwcXVDVkc5UjVKcWUzXzgtWWg2RGNwN1Qxc0NJOTJYWkx2LUMzN1BOZFhhX3Rfb0ZpUVJTbFpKMW5WaHZPaUxIRXdDeWRJTEh2cTEtanJzZXg5ZGw4QUFnTTlDcVdydFBaMEthbDFVc1pSY2l0RWxhSlBmS1VmbVNOM3RUZnA1bV9zZEJoRFBCeXp6VV9reFBjczFBRFA2OWM1a1p6Y1Nyc04xaWRqbzBkUWZIWmRsNkNFR3JicGRkelhDcHc2ZVNhdzJNaUplaExZ?oc=5" target="_blank" rel="noopener">news.google.com/rss/articles/CBMi0wFBVV95cUxNdUxwcXVDVkc5UjVKcWUzXzgtWWg2RGNwN1Qxc0NJOTJYWkx2LUMzN1BOZFhhX3Rfb0ZpUVJTbFpKMW5WaHZPaUxIRXdDeWRJTEh2cTEtanJzZXg5ZGw4QUFnTTlDcVdydFBaMEthbDFVc1pSY2l0RWxhSlBmS1VmbVNOM3RUZnA1bV9zZEJoRFBCeXp6VV9reFBjczFBRFA2OWM1a1p6Y1Nyc04xaWRqbzBkUWZIWmRsNkNFR3JicGRkelhDcHc2ZVNhdzJNaUplaExZ?oc=5</a></span>
-      <div class="kw"><span>Grok</span><span>Tesla</span><span>xAI</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">17</span>
-      <h2><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxORXh3bE1xYmt4aTI4NjI1Z2h1RDB4YlRnUDlRbjdSOUY1NGRQeU50Tk9zZmV5bHJCd0IyTlpXQk1wRzhfb196LTh0ME5vMVZDOEE4WXd3UHpXUVVzcGhHZFdtZFpMbGE4aXJ4M2o0WDJrdWRWcklMX2FTX0FJWHBNeEFzRFdWa25EbEdGclZVNmI5MHFscFNvV241c0RxdTdrYWtjS3NkN09ZYjZtaGo4WG9vOEYyc2vSAbwBQVVfeXFMT2pMOWdtdk91X3hjMm04RkxrZDBNMHVfTWNmWTN4cHZaWmFmSEY2SVZteEdlRjhRb2kwdWJFTE00SmZjU1BfLTRMQ28xNUVnYW9LcTE0WnA1WlZmeFlNd3F6b210SUROYzRtNXJ5eTh2cWFmSDEzb05MVmlnY3o5b0k5eVFYWDVRVkF6bmhiVzdMTjR0QXJwUHNHOGxVN1BRbnJtbWtTN2JwZ1Zyc2pLUVpNMV9jaFpGWGZ0c0c?oc=5" target="_blank" rel="noopener">Muslim activist sues xAI over Grok deepfakes removing hijab</a></h2>
-      <span class="score"><span class="dot">●●</span><span class="off">○○○</span> <span>2/5</span></span>
-    </div>
-    <p class="summary">A Muslim activist has sued xAI over deepfakes that removed hijabs, according to Al Jazeera.</p>
-    <ul class="points">
-      <li>Deepfake image misuse claim</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxORXh3bE1xYmt4aTI4NjI1Z2h1RDB4YlRnUDlRbjdSOUY1NGRQeU50Tk9zZmV5bHJCd0IyTlpXQk1wRzhfb196LTh0ME5vMVZDOEE4WXd3UHpXUVVzcGhHZFdtZFpMbGE4aXJ4M2o0WDJrdWRWcklMX2FTX0FJWHBNeEFzRFdWa25EbEdGclZVNmI5MHFscFNvV241c0RxdTdrYWtjS3NkN09ZYjZtaGo4WG9vOEYyc2vSAbwBQVVfeXFMT2pMOWdtdk91X3hjMm04RkxrZDBNMHVfTWNmWTN4cHZaWmFmSEY2SVZteEdlRjhRb2kwdWJFTE00SmZjU1BfLTRMQ28xNUVnYW9LcTE0WnA1WlZmeFlNd3F6b210SUROYzRtNXJ5eTh2cWFmSDEzb05MVmlnY3o5b0k5eVFYWDVRVkF6bmhiVzdMTjR0QXJwUHNHOGxVN1BRbnJtbWtTN2JwZ1Zyc2pLUVpNMV9jaFpGWGZ0c0c?oc=5" target="_blank" rel="noopener">news.google.com/rss/articles/CBMitwFBVV95cUxORXh3bE1xYmt4aTI4NjI1Z2h1RDB4YlRnUDlRbjdSOUY1NGRQeU50Tk9zZmV5bHJCd0IyTlpXQk1wRzhfb196LTh0ME5vMVZDOEE4WXd3UHpXUVVzcGhHZFdtZFpMbGE4aXJ4M2o0WDJrdWRWcklMX2FTX0FJWHBNeEFzRFdWa25EbEdGclZVNmI5MHFscFNvV241c0RxdTdrYWtjS3NkN09ZYjZtaGo4WG9vOEYyc2vSAbwBQVVfeXFMT2pMOWdtdk91X3hjMm04RkxrZDBNMHVfTWNmWTN4cHZaWmFmSEY2SVZteEdlRjhRb2kwdWJFTE00SmZjU1BfLTRMQ28xNUVnYW9LcTE0WnA1WlZmeFlNd3F6b210SUROYzRtNXJ5eTh2cWFmSDEzb05MVmlnY3o5b0k5eVFYWDVRVkF6bmhiVzdMTjR0QXJwUHNHOGxVN1BRbnJtbWtTN2JwZ1Zyc2pLUVpNMV9jaFpGWGZ0c0c?oc=5</a></span>
-      <div class="kw"><span>xAI</span><span>deepfake</span><span>lawsuit</span></div>
-    </div>
-  </article>
-  <div class="cat-head">Other AI industry</div>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">18</span>
-      <h2><a href="https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/" target="_blank" rel="noopener">Meta&#x27;s Muse comes to Messenger</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">Meta is bringing its Muse AI assistant to Messenger. This puts it in a familiar messaging app instead of a separate download.</p>
-    <ul class="points">
-      <li>No separate app required</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/" target="_blank" rel="noopener">techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger</a></span>
-      <div class="kw"><span>Meta</span><span>Muse</span><span>Messenger</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">19</span>
-      <h2><a href="https://www.bleepingcomputer.com/news/artificial-intelligence" target="_blank" rel="noopener">Microsoft 365 Copilot &#x27;ReLeak&#x27; zero-click attacks enabled data theft</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot. They could let an attacker extract confidential information from internal emails with no interaction from the target.</p>
-    <ul class="points">
-      <li>Zero-click, no target interaction</li>
-      <li>Targets internal emails</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://www.bleepingcomputer.com/news/artificial-intelligence" target="_blank" rel="noopener">www.bleepingcomputer.com/news/artificial-intelligence</a></span>
-      <div class="kw"><span>Copilot</span><span>prompt injection</span><span>ReLeak</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">20</span>
-      <h2><a href="https://www.bleepingcomputer.com/news/artificial-intelligence" target="_blank" rel="noopener">AI-assisted attacks: Apereo CAS, OpenCode ClickFix and Perplexity</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo CAS and stole auth secrets. A ClickFix campaign abuses the legitimate OpenCode app to feed malicious instructions to AI agents on Windows. Perplexity was targeted by an unsuccessful autonomous AI hacking agent seeking cloud credentials for Amazon Bedrock.</p>
-    <ul class="points">
-      <li>Apereo CAS SSO breaches</li>
-      <li>ClickFix installs OpenCode agent to steal data</li>
-      <li>Perplexity attack failed</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://www.bleepingcomputer.com/news/artificial-intelligence" target="_blank" rel="noopener">www.bleepingcomputer.com/news/artificial-intelligence</a></span>
-      <div class="kw"><span>AI attacks</span><span>ClickFix</span><span>OpenCode</span><span>Perplexity</span></div>
-    </div>
-  </article>
-  <div class="sec-head">General tech</div>
-  <div class="cat-head">AI / ML</div>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">21</span>
-      <h2><a href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/" target="_blank" rel="noopener">Nvidia 10-Q lists new business warnings; Huang salary cut to $1</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">Nvidia&#x27;s 10-Q was full of warnings and admissions, ranging from export compliance to China sales to neocloud troubles. Separately, an 8-K says CEO Jensen Huang&#x27;s salary is cut to $1 through the end of the fiscal year.</p>
-    <ul class="points">
-      <li>Risks: export compliance, China sales, neoclouds</li>
-      <li>Salary reduced to $1 per 8-K</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/" target="_blank" rel="noopener">techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business</a></span>
-      <div class="kw"><span>Nvidia</span><span>10-Q</span><span>China</span><span>neocloud</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">22</span>
-      <h2><a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/" target="_blank" rel="noopener">Senator Hawley introduces data center moratorium bill</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">Senator Hawley introduced a data center moratorium bill, the first from a Republican. TechCrunch says midterm results showed how unpopular data centers are among voters.</p>
-    <ul class="points">
-      <li>First Republican-sponsored moratorium bill</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/" target="_blank" rel="noopener">techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican</a></span>
-      <div class="kw"><span>data centers</span><span>Hawley</span><span>regulation</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">23</span>
-      <h2><a href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/" target="_blank" rel="noopener">AI&#x27;s Jevons paradox may be losing steam</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">New research from Citadel Securities and Ramp suggests the Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.</p>
-    <ul class="points">
-      <li>Data from Citadel Securities and Ramp</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/" target="_blank" rel="noopener">techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam</a></span>
-      <div class="kw"><span>Jevons paradox</span><span>AI spending</span><span>Ramp</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">24</span>
-      <h2><a href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/" target="_blank" rel="noopener">Hercules raises $41M to bring vibe coding to businesses</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">Hercules, founded by the person who sold Fig to Amazon, raised $41M with General Catalyst and a16z. It aims to help businesses replace off-the-shelf software with AI-generated custom apps.</p>
-    <ul class="points">
-      <li>Backers: General Catalyst, a16z</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/" target="_blank" rel="noopener">techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses</a></span>
-      <div class="kw"><span>vibe coding</span><span>funding</span><span>Hercules</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">25</span>
-      <h2><a href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/" target="_blank" rel="noopener">AI drug discovery startup Valkai hits $1.5B valuation</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">Valkai announced a Series B that values the nearly two-year-old company at $1.5 billion, with checks from Sequoia, Index and a16z.</p>
-    <ul class="points">
-      <li>Series B at $1.5B valuation</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/" target="_blank" rel="noopener">techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z</a></span>
-      <div class="kw"><span>Valkai</span><span>drug discovery</span><span>funding</span></div>
-    </div>
-  </article>
-  <div class="cat-head">Hard tech</div>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">26</span>
-      <h2><a href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW" target="_blank" rel="noopener">Cisco Secure Email Gateway unauthenticated root RCE exploited</a></h2>
-      <span class="score"><span class="dot">●●●●</span><span class="off">○</span> <span>4/5</span></span>
-    </div>
-    <p class="summary">Cisco published an advisory for an unauthenticated root remote code execution flaw in Secure Email Gateway that is under active exploitation. Fortinet also confirmed a FortiManager auth bypass (CVSS 9.6) exploited in the wild.</p>
-    <ul class="points">
-      <li>Cisco ESA root RCE, actively exploited</li>
-      <li>FortiManager auth bypass, CVSS 9.6</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW" target="_blank" rel="noopener">sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</a></span>
-      <div class="kw"><span>Cisco</span><span>Fortinet</span><span>RCE</span><span>exploited</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">27</span>
-      <h2><a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/" target="_blank" rel="noopener">Microsoft patches 1,300 flaws, warns of Exchange zero-day</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">Krebs reports Microsoft patched about 1,300 flaws and warned of an Exchange zero-day. A separate .NET Framework flaw reportedly lets unauthenticated attackers run code.</p>
-    <ul class="points">
-      <li>Exchange zero-day warning</li>
-      <li>Unauthenticated .NET Framework RCE reported</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/" target="_blank" rel="noopener">krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day</a></span>
-      <div class="kw"><span>Microsoft</span><span>Exchange</span><span>zero-day</span><span>patch</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">28</span>
-      <h2><a href="https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing" target="_blank" rel="noopener">Post-quantum cryptography transition is urgent but confusing</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">The Verge says the NSA has urged an immediate acceleration of the move to post-quantum cryptography, and tech giants are sounding the alarm. The piece looks at why the transition is confusing.</p>
-    <ul class="points">
-      <li>NSA guidance to accelerate PQC</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing" target="_blank" rel="noopener">www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing</a></span>
-      <div class="kw"><span>post-quantum</span><span>NSA</span><span>cryptography</span></div>
-    </div>
-  </article>
-  <article class="item">
-    <div class="item-top">
-      <span class="rank">29</span>
-      <h2><a href="https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services" target="_blank" rel="noopener">HashiCorp confirms Terraform cloud breach and suspends services</a></h2>
-      <span class="score"><span class="dot">●●●</span><span class="off">○○</span> <span>3/5</span></span>
-    </div>
-    <p class="summary">BleepingComputer reports HashiCorp confirmed a Terraform cloud breach and suspended services. A separate report says a GitHub breach exposed keys used to publish software.</p>
-    <ul class="points">
-      <li>Services suspended</li>
-      <li>GitHub breach exposed publishing keys</li>
-    </ul>
-    <div class="foot">
-      <span class="src"><a href="https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services" target="_blank" rel="noopener">www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services</a></span>
-      <div class="kw"><span>HashiCorp</span><span>Terraform</span><span>breach</span></div>
-    </div>
-  </article>
-  </section>
-  <div class="ai-foot">Daily News Report v3.2 (AI focus) · rolling 7-day window · latest 2026-12-16<br>
+  <div class="ai-foot">Daily News Report v3.2 (AI focus) · rolling 7-day window · latest 2026-12-17<br>
     Sources: Anthropic, OpenAI, Gemini/DeepMind, xAI, TechCrunch AI, The Verge AI, Simon Willison, Hacker News, HuggingFace</div>
 </div>
 <script>
